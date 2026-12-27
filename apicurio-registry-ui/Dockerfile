@@ -1,3 +1,3 @@
 # syntax=docker/dockerfile:1.28@sha256:bb22d9815c728170f72750f4e5b0d672e06176142e1d602c7e66c050100b7e5b
 
-FROM apicurio/apicurio-registry-ui:3.3.3@sha256:ca660c798ce30764ca429d4a0bae5822820db1529d743bb021707201b5b51aff
+FROM apicurio/apicurio-registry-ui:3.4.1@sha256:f1c07e289bdd058d7a3ede76a49d45bc442adbb9ee7be10f1ffd89e64d47367d
